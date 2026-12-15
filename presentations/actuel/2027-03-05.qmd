@@ -1,0 +1,16 @@
+---
+title: "TBA"
+author: "[Isaac Gibbs](https://isgibbs.github.io/)"
+date: 2027-03-05
+categories: [2026-2027]
+draft: false
+room: ""
+time: "TBD"
+url:  https://isgibbs.github.io/
+---
+
+# Résumé
+
+# Biographie
+
+Isaac Gibbs is an Assistant Professor of Statistics at the University of Toronto. Previously, he was a postdoc at UC Berkeley advised by Ryan Tibshirani. Isaac completed his Ph.D. in Statistics at Stanford University, working with Emmanuel Candès, and obtained a B.Sc. in Math and Computer Science at McGill University. His research spans a variety of topics in predictive inference, distribution-free uncertainty quantification, online learning, and high-dimensional statistics.

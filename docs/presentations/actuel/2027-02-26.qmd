@@ -1,0 +1,16 @@
+---
+title: "TBA"
+author: "[Andre Cire](https://utsc.utoronto.ca/mgmt/andre-cire)"
+date: 2027-02-26
+categories: [2026-2027]
+draft: false
+room: ""
+time: "TBD"
+url:  https://utsc.utoronto.ca/mgmt/andre-cire
+---
+
+# Résumé
+
+# Biographie
+
+Andre Augusto Cire is an Associate Professor at the Department of Management at the University of Toronto Scarborough, cross-appointed with the Operations Management area at the Rotman School of Management. Andre's research investigates new methodologies to address large-scale, difficult optimization problems arising in organizations, with a recent focus on discrete optimization, scheduling, social good, and healthcare applications. To this end, Andre's research agenda considers rigorous approaches that incorporate concepts from mathematical programming, dynamic programming, and artificial intelligence to derive actionable insights and computationally efficient techniques.
